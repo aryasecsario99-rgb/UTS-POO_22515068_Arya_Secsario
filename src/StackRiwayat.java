@@ -4,7 +4,7 @@ public class StackRiwayat {
     private int kapasitas;
 
     public StackRiwayat() {
-        this.kapasitas = 10;
+        this.kapasitas = 2;
         this.data = new String[kapasitas];
         this.top = -1;
     }

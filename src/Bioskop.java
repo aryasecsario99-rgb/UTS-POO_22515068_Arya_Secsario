@@ -7,7 +7,7 @@ public class Bioskop {
     private int jumlahFilm;
     private int jumlahStudio;
     private int jumlahTiket;
-    private static final int MAKS_KAPASITAS = 100;
+    private static final int MAKS_KAPASITAS = 2;
 
     public Bioskop() {
         this.namaBioskop = "";

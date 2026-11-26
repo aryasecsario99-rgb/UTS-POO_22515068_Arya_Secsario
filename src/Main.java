@@ -24,11 +24,11 @@ public class Main {
             try {
                 System.out.print("Pilih menu: ");
                 pilihan = scanner.nextInt();
-                scanner.nextLine(); // consume newline
+                scanner.nextLine(); 
                 prosesPilihan(pilihan);
             } catch (InputMismatchException e) {
                 System.out.println("Input tidak valid! Masukkan angka.");
-                scanner.nextLine(); // clear buffer
+                scanner.nextLine(); 
             } catch (IllegalStateException | IllegalArgumentException e) {
                 System.out.println("Error: " + e.getMessage());
             }
@@ -92,7 +92,7 @@ public class Main {
                 bioskop.tampilkanLaporan();
                 break;
             case 0:
-                // Exit handled in main loop
+               
                 break;
             default:
                 System.out.println("Pilihan tidak tersedia!");
@@ -113,7 +113,7 @@ public class Main {
         int batasUsia = scanner.nextInt();
         System.out.print("Harga Tiket: ");
         double hargaTiket = scanner.nextDouble();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine(); 
 
         Film film = new Film(idFilm, judul, genre, durasi, batasUsia, hargaTiket);
         bioskop.tambahFilm(film);
@@ -129,7 +129,7 @@ public class Main {
         String namaStudio = scanner.nextLine().trim();
         System.out.print("Kapasitas: ");
         int kapasitas = scanner.nextInt();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine(); 
 
         Studio studio = new Studio(idStudio, namaStudio, kapasitas);
         bioskop.tambahStudio(studio);
@@ -149,7 +149,7 @@ public class Main {
         String idFilm = scanner.next();
         System.out.print("ID Studio: ");
         String idStudio = scanner.next();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine(); 
 
         bioskop.pesanTiket(idTiket, namaPenonton, nomorKursi, idFilm, idStudio);
         riwayat.push("Pesan tiket: " + idTiket + " untuk " + namaPenonton);
